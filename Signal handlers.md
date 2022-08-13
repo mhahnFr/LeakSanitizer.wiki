@@ -1,6 +1,6 @@
 The LeakSanitizer adds a few signal handlers to your program.
 
-## SIGUSR1
+### SIGUSR1
 The ``SIGUSR1`` causes the current memory statistics to be print. It shows you the amount of the currently
 allocated objects and the amount of the currently allocated bytes as well as their peek values.
 
@@ -16,7 +16,7 @@ Stats of the memory usage so far:
 [**********************************************                                                      ] of 661 objects peek
 ```
 
-## SIGUSR2
+### SIGUSR2
 The ``SIGUSR2`` causes the callstack of the signal handler to be print. One can easily see what the program is actually doing
 using that callstack.
 
@@ -49,7 +49,7 @@ at: main + 109
 at: start + 1
 ```
 
-## SIGSEGV and SIGBUS
+### SIGSEGV and SIGBUS
 Upon receipt of a memory violation signal, the program is terminated and the callstack of the violation is printed.
 The faulty address is also printed.
 
