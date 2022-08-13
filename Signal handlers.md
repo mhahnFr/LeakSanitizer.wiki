@@ -1,4 +1,3 @@
-# The signal handlers of the LeakSanitizer
 The LeakSanitizer adds a few signal handlers to your program.
 
 ## SIGUSR1

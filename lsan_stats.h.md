@@ -1,36 +1,50 @@
-# The header [``lsan_stats.h``]()
 In this header, all statistics about the allocations can be queried.
 
-## ``extern bool __lsan_printStatsOnExit``
+### ``extern bool __lsan_printStatsOnExit``
 Defaults to `false`. Setting it to `true` will cause the sanitizer to print the statistics upon normal
 termination of the program.
 
-## ``size_t __lsan_getTotalMallocs()``
+### ``size_t __lsan_getTotalMallocs()``
 Returns the total count of alloctions ever registered by the sanitizer.
 
-## ``size_t __lsan_getTotalBytes()``
+### ``size_t __lsan_getTotalBytes()``
 Returns the total count of allocated bytes ever registered by the sanitizer.
 
-## ``size_t __lsan_getTotalFrees()``
+### ``size_t __lsan_getTotalFrees()``
 Returns the total count of freed objects that were previously registered by the sanitizer.
 
-## ``size_t __lsan_getCurrentMallocCount()``
+### ``size_t __lsan_getCurrentMallocCount()``
 Returns the count of the currently allocated objects registered by the sanitizer.
 
-## ``size_t __lsan_getCurrentByteCount()``
+### ``size_t __lsan_getCurrentByteCount()``
 Returns the count of the currently allocated bytes registered by the sanitizer.
 
-## ``size_t __lsan_getMallocPeek()``
+### ``size_t __lsan_getMallocPeek()``
 Returns the highest count of objects in the heap at the same time.
 
-## ``size_t __lsan_getBytePeek()``
+### ``size_t __lsan_getBytePeek()``
 Returns the highest count of bytes in the heap at the same time.
 
-## ``void __lsan_printStats()``
+### ``void __lsan_printStats()``
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
-using []().
+using [``__lsan_printStatsWithWidth(size_t)``]().
 
 Example:
+```
+Stats of the memory usage so far:
+299 objects in the heap, peek 661, 525 deleted objects.
+
+7.72 MiB currently used, peek 7.72 MiB.
+[****************************************************************************************************] of 7.72 MiB peek
+
+299 objects currently in the heap, peek 661 objects.
+[**********************************************                                                      ] of 661 objects peek
+```
+
+### ``void __lsan_printStatsWithWidth(size_t)``
+Prints the statistics of the allocations. The size of the bar is specified by the given argument.
+
+Example with a width of `100`:
 ```
 Stats of the memory usage so far:
 299 objects in the heap, peek 661, 525 deleted objects.
