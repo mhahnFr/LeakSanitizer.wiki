@@ -27,7 +27,7 @@ Returns the highest count of bytes in the heap at the same time.
 
 ### ``void __lsan_printStats()``
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
-using [``__lsan_printStatsWithWidth(size_t)``]().
+using [``__lsan_printStatsWithWidth(size_t)``](#void-__lsan_printstatswithwidthsize_t).
 
 Example:
 ```
