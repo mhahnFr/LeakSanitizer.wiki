@@ -4,7 +4,7 @@ Here you can find all informations about the LeakSanitizer as well as the docume
 ## The features
 - Sending a ``SIGUSR1`` prints statistics of the current memory usage.
 - Sending a ``SIGUSR2`` prints a callstack where the signal has been received.
-- More about signal handlers [[here|Signal handlers]].
+- More about signal handlers [[``here``|Signal handlers]].
 
 The statistic can be queried inside of your program, refer to the [[documentation of ``lsan_stats.h``|lsan_stats.h]].
 
