@@ -1,1 +1,21 @@
+Using the variables defined in this header, the behaviour of the sanitizer can be adjusted.
 
+### ``extern bool __lsan_humanPrint``
+If this value is set to `true`, the byte amounts are printed in a human friendly way.  
+Defaults to `true`.
+
+### ``extern bool __lsan_invalidCrash``
+If this value is set to `true`, the program is terminated when doing something invalid regarding the 
+memory management.  
+Defaults to `true`.
+
+### ``extern bool __lsan_invalidFree``
+If this value is set to `true`, the freed pointers are checked fo whether they have previously been
+allocated using the sanitizer. If a pointer which is unknown to the sanitizer is being freed, a warning
+or a termination is issued, according to the value [``__lsan_invalidCrash``](#). Freeing a `null`
+pointer is _not_ checked by this flag, but by [``__lsan_freeNull``](#).  
+Defaults to `false`.
+
+### ``extern bool __lsan_freeNull``
+If this value is set to `true`, a warning is issued when a `null` pointer is freed. It does not cause
+a termination of the program, regardless of [``__lsan_invalidCrash``](#).
