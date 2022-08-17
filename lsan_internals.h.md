@@ -4,6 +4,11 @@ Using the variables defined in this header, the behaviour of the sanitizer can b
 If this value is set to `true`, the byte amounts are printed in a human friendly way.  
 Defaults to `true`.
 
+### ``extern bool __lsan_printCout``
+If this value is set to `true`, normal messages are printed to the standard output stream. Otherwise
+the standard error stream is also used for normal messages.  
+Defaults to `false`.
+
 ### ``extern bool __lsan_invalidCrash``
 If this value is set to `true`, the program is terminated when doing something invalid regarding the 
 memory management.  
