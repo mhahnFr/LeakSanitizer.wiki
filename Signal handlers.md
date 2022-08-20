@@ -1,7 +1,7 @@
 The LeakSanitizer adds a few signal handlers to your program.
 
 ### SIGUSR1
-The ``SIGUSR1`` causes the current memory statistics to be print. It shows you the amount of the currently
+The ``SIGUSR1`` causes the current memory statistics to be printed. It shows you the amount of the currently
 allocated objects and the amount of the currently allocated bytes as well as their peek values.
 
 Example:

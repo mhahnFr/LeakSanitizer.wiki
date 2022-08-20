@@ -15,8 +15,8 @@ memory management.
 Defaults to `true`.
 
 ### ``extern bool __lsan_invalidFree``
-If this value is set to `true`, the freed pointers are checked fo whether they have previously been
-allocated using the sanitizer. If a pointer which is unknown to the sanitizer is being freed, a warning
+If this value is set to `true`, the freed pointers are checked for whether they have previously been
+allocated using the sanitizer. If a pointer which is unknown to the sanitizer is freed, a warning
 or a termination is issued, according to the value [``__lsan_invalidCrash``](#extern-bool-__lsan_invalidcrash).
 Freeing a `null` pointer is _not_ checked by this flag, but by [``__lsan_freeNull``](#extern-bool-__lsan_freenull).  
 Defaults to `false`.
