@@ -28,6 +28,8 @@ Returns the highest count of bytes in the heap at the same time.
 ### ``void __lsan_printStats()``
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
 using [``__lsan_printStatsWithWidth(size_t)``](#void-__lsan_printstatswithwidthsize_t).
+The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
+is used for the printing.
 
 Example:
 ```
@@ -42,7 +44,9 @@ Stats of the memory usage so far:
 ```
 
 ### ``void __lsan_printStatsWithWidth(size_t)``
-Prints the statistics of the allocations. The size of the bar is specified by the given argument.
+Prints the statistics of the allocations. The size of the bar is specified by the given argument. The output
+stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
+is used for the printing.
 
 Example with a width of `100`:
 ```
