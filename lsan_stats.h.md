@@ -29,7 +29,8 @@ Returns the highest count of bytes in the heap at the same time.
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
 using [``__lsan_printStatsWithWidth(size_t)``](#void-__lsan_printstatswithwidthsize_t).
 The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing.
+is used for the printing. The byte amounts are printed in a humanfriendly if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is set to `true`.
 
 Example:
 ```
@@ -46,16 +47,17 @@ Stats of the memory usage so far:
 ### ``void __lsan_printStatsWithWidth(size_t)``
 Prints the statistics of the allocations. The size of the bar is specified by the given argument. The output
 stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing.
+is used for the printing. The byte amounts are printed in a humanfriendly if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is set to `true`.
 
-Example with a width of `100`:
+Example with a width of `65`:
 ```
 Stats of the memory usage so far:
-299 objects in the heap, peek 661, 525 deleted objects.
+299 objects in the heap, peek 661, 685 deleted objects.
 
 7.72 MiB currently used, peek 7.72 MiB.
-[****************************************************************************************************] of 7.72 MiB peek
+[*****************************************************************] of 7.72 MiB peek
 
 299 objects currently in the heap, peek 661 objects.
-[**********************************************                                                      ] of 661 objects peek
+[******************************                                   ] of 661 objects peek
 ```
