@@ -9,6 +9,16 @@ If this value is set to `true`, normal messages are printed to the standard outp
 the standard error stream is also used for normal messages.  
 Defaults to `false`.
 
+### ``extern bool __lsan_printFormatted``
+If this value is set to `true`, ANSII escape codes are used to format the output of this sanitizer.
+Otherwise, the output is not formatted using escape codes.
+Defaults to `true`.
+
+### ``extern bool __lsan_printLicense``
+If this value is set to `true`, the license informations are printed upon normal termination of the
+program.
+Defaults to `true`.
+
 ### ``extern bool __lsan_invalidCrash``
 If this value is set to `true`, the program is terminated when doing something invalid regarding the 
 memory management.  
