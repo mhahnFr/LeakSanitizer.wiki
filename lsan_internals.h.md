@@ -11,12 +11,12 @@ Defaults to `false`.
 
 ### ``extern bool __lsan_printFormatted``
 If this value is set to `true`, ANSII escape codes are used to format the output of this sanitizer.
-Otherwise, the output is not formatted using escape codes.
+Otherwise, the output is not formatted using escape codes.  
 Defaults to `true`.
 
 ### ``extern bool __lsan_printLicense``
 If this value is set to `true`, the license informations are printed upon normal termination of the
-program.
+program.  
 Defaults to `true`.
 
 ### ``extern bool __lsan_invalidCrash``
