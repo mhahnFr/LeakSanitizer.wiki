@@ -7,13 +7,13 @@ allocated objects and the amount of the currently allocated bytes as well as the
 Example:
 ```
 Stats of the memory usage so far:
-299 objects in the heap, peek 661, 485 deleted objects.
+297 objects in the heap, peek 661, 485 deleted objects.
 
 7.72 MiB currently used, peek 7.72 MiB.
-[****************************************************************************************************] of 7.72 MiB peek
+[====================================================================================================] of 7.72 MiB peek
 
-299 objects currently in the heap, peek 661 objects.
-[**********************************************                                                      ] of 661 objects peek
+297 objects currently in the heap, peek 661 objects.
+[=============================================.......................................................] of 661 objects peek
 ```
 
 ### SIGUSR2

@@ -41,13 +41,13 @@ crash the program, even in the case the memory statistics are unavailable.
 Example:
 ```
 Stats of the memory usage so far:
-299 objects in the heap, peek 661, 525 deleted objects.
+297 objects in the heap, peek 661, 485 deleted objects.
 
 7.72 MiB currently used, peek 7.72 MiB.
-[****************************************************************************************************] of 7.72 MiB peek
+[====================================================================================================] of 7.72 MiB peek
 
-299 objects currently in the heap, peek 661 objects.
-[**********************************************                                                      ] of 661 objects peek
+297 objects currently in the heap, peek 661 objects.
+[=============================================.......................................................] of 661 objects peek
 ```
 
 ### ``void __lsan_printStatsWithWidth(size_t)``
@@ -61,11 +61,11 @@ even in the case the memory statistics are unavailable.
 Example with a width of `65`:
 ```
 Stats of the memory usage so far:
-299 objects in the heap, peek 661, 685 deleted objects.
+299 objects in the heap, peek 661, 565 deleted objects.
 
 7.72 MiB currently used, peek 7.72 MiB.
-[*****************************************************************] of 7.72 MiB peek
+[=================================================================] of 7.72 MiB peek
 
 299 objects currently in the heap, peek 661 objects.
-[******************************                                   ] of 661 objects peek
+[==============================...................................] of 661 objects peek
 ```
