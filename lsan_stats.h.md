@@ -33,7 +33,7 @@ memory statistics are queried regardless, the sanitizer might crash.
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
 using [``__lsan_printStatsWithWidth(size_t)``](#void-__lsan_printstatswithwidthsize_t).
 The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing. The byte amounts are printed in a humanfriendly if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is used for the printing. The byte amounts are printed human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
 is set to `true`. This function already checks for the availability of the memory statistics using the
 function [``__lsan_statsAvailable()``](#bool-__lsan_statsavailable), and guarantees to _not_
 crash the program, even in the case the memory statistics are unavailable.
@@ -53,7 +53,7 @@ Stats of the memory usage so far:
 ### ``void __lsan_printStatsWithWidth(size_t)``
 Prints the statistics of the allocations. The size of the bar is specified by the given argument. The output
 stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing. The byte amounts are printed in a humanfriendly if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is used for the printing. The byte amounts are printed in a human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
 is set to `true`. This function already checks for the availability of the memory statistics using the function
 [``__lsan_statsAvailable()``](#bool-__lsan_statsavailable), and guarantees to _not_ crash the program,
 even in the case the memory statistics are unavailable.
