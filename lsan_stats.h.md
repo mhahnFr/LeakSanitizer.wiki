@@ -32,12 +32,12 @@ memory statistics are queried regardless, the sanitizer might crash.
 Added in version ``1.1``.
 
 ### ``bool __lsan_fStatsAvailable()``
-Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationatatsavailable).
+Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
 
 Added in version ``1.2``.
 
 ### ``bool __lsan_fragStatsAvailable()``
-Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationatatsavailable).
+Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
 
 Added in version ``1.2``.
 
