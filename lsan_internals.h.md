@@ -9,21 +9,21 @@ If this value is set to `true`, normal messages are printed to the standard outp
 the standard error stream is also used for normal messages.  
 Defaults to `false`.
 
-Added in version ``1.1``.
+Added in version **1.1**.
 
 ### ``extern bool __lsan_printFormatted``
 If this value is set to `true`, ANSII escape codes are used to format the output of this sanitizer.
 Otherwise, the output is not formatted using escape codes.  
 Defaults to `true`.
 
-Added in version ``1.1``.
+Added in version **1.1**.
 
 ### ``extern bool __lsan_printLicense``
 If this value is set to `true`, the license informations are printed upon normal termination of the
 program.  
 Defaults to `true`.
 
-Added in version ``1.1``.
+Added in version **1.1**.
 
 ### ``extern bool __lsan_invalidCrash``
 If this value is set to `true`, the program is terminated when doing something invalid regarding the 
@@ -46,4 +46,4 @@ If this value is set to `true`, the memory fragmentation can be analyzed. It sho
 beginning of the program in order to get realistic results.  
 Defaults to `false`.
 
-Added in version ``1.2``.
+Added in version **1.2**.

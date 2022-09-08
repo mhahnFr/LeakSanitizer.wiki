@@ -29,33 +29,33 @@ Returns the highest count of bytes in the heap at the same time.
 Returns whether the memory statistics can be queried savely. If it returns `false`, but the
 memory statistics are queried regardless, the sanitizer might crash.
 
-Added in version ``1.1``.
+Added in version **1.1**.
 
 ### ``bool __lsan_fStatsAvailable()``
 Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``bool __lsan_fragStatsAvailable()``
 Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``bool __lsan_fragmentationStatsAvailable()``
 Returns whether the memory fragmentation statistics can be queried savely. If it returns false,
 the statistics can be queried regardless without crash, but they might be wrong.
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printFStats()``
 Abbreviation for [``__lsan_printFragmentationStats()``](#void-__lsan_printfragmentationstats).
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printFragStats()``
 Abbreviation for [``__lsan_printFragmentationStats()``](#void-__lsan_printfragmentationstats).
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printFragmentationStats()``
 Prints the statistics of the memory fragmentation. The bar has a size of 100 characters, it can be
@@ -79,17 +79,17 @@ Stats of the memory fragmentation so far:
 [=.=.=.=..=.===..============.........=========.=====================================================] of 122854 objects total
 ```
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printFStatsWithWidth(size_t)``
 Abbreviation for [``__lsan_printFragmentationStatsWithWidth(size_t)``](#void-__lsan_printfragmentationstatswithwidthsize_t).
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printFragStatsWithWidth(size_t)``
 Abbreviation for [``__lsan_printFragmentationStatsWithWidth(size_t)``](#void-__lsan_printfragmentationstatswithwidthsize_t).
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printFragmentationStatsWithWidth(size_t)``
 Prints the statistics of the memory fragmentation. The size of the bar is specified by the given argument.
@@ -112,7 +112,7 @@ Stats of the memory fragmentation so far:
 [===.=..=..========......======.==================================] of 122854 objects total
 ```
 
-Added in version ``1.2``.
+Added in version **1.2**.
 
 ### ``void __lsan_printStats()``
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
