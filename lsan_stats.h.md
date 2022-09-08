@@ -29,6 +29,91 @@ Returns the highest count of bytes in the heap at the same time.
 Returns whether the memory statistics can be queried savely. If it returns `false`, but the
 memory statistics are queried regardless, the sanitizer might crash.
 
+Added in version ``1.1``.
+
+### ``bool __lsan_fStatsAvailable()``
+Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationatatsavailable).
+
+Added in version ``1.2``.
+
+### ``bool __lsan_fragStatsAvailable()``
+Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationatatsavailable).
+
+Added in version ``1.2``.
+
+### ``bool __lsan_fragmentationStatsAvailable()``
+Returns whether the memory fragmentation statistics can be queried savely. If it returns false,
+the statistics can be queried regardless without crash, but they might be wrong.
+
+Added in version ``1.2``.
+
+### ``void __lsan_printFStats()``
+Abbreviation for [``__lsan_printFragmentationStats()``](#void-__lsan_printfragmentationstats).
+
+Added in version ``1.2``.
+
+### ``void __lsan_printFragStats()``
+Abbreviation for [``__lsan_printFragmentationStats()``](#void-__lsan_printfragmentationstats).
+
+Added in version ``1.2``.
+
+### ``void __lsan_printFragmentationStats()``
+Prints the statistics of the memory fragmentation. The bar has a size of 100 characters, it can be
+adjusted by using [``__lsan_printFragmentationWithWidth(size_t)``](#void-__lsan_printfragmentationstatswithwidthsize_t).
+The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
+is used for the printing. The byte amounts are printed human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is set to `true`.  
+This function already checks for the availability of the memory statistics using the function
+[``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable) and guarantees
+to _not_ crash the program, even in the case th memory fragmentation statistics are unavailable.
+
+Example:
+```
+Stats of the memory fragmentation so far:
+97587 objects in the heap, peek 120463, 415640 deleted objects.
+
+5.49 MiB currently used, peek 7.25 MiB.
+[=...................................................=....======.....====.==========================.] of 13.55 MiB total
+
+97587 objects currently in the heap, peek 120463 objects.
+[=.=.=.=..=.===..============.........=========.=====================================================] of 122854 objects total
+```
+
+Added in version ``1.2``.
+
+### ``void __lsan_printFStatsWithWidth(size_t)``
+Abbreviation for [``__lsan_printFragmentationStatsWithWidth(size_t)``](#void-__lsan_printfragmentationstatswithwidthsize_t).
+
+Added in version ``1.2``.
+
+### ``void __lsan_printFragStatsWithWidth(size_t)``
+Abbreviation for [``__lsan_printFragmentationStatsWithWidth(size_t)``](#void-__lsan_printfragmentationstatswithwidthsize_t).
+
+Added in version ``1.2``.
+
+### ``void __lsan_printFragmentationStatsWithWidth(size_t)``
+Prints the statistics of the memory fragmentation. The size of the bar is specified by the given argument.
+The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
+is used for the printing. The byte amounts are printed human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is set to `true`.  
+This function already checks for the availability of the memory fragmentation statistics using th function
+[``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable) and guarantees
+to not crash the program, even in the case the memory fragmentation statistics are unavailable.
+
+Example with a width of `65`:
+```
+Stats of the memory fragmentation so far:
+97587 objects in the heap, peek 120463, 415640 deleted objects.
+
+5.49 MiB currently used, peek 7.25 MiB.
+[=....................................====...=====================] of 13.55 MiB total
+
+97587 objects currently in the heap, peek 120463 objects.
+[===.=..=..========......======.==================================] of 122854 objects total
+```
+
+Added in version ``1.2``.
+
 ### ``void __lsan_printStats()``
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
 using [``__lsan_printStatsWithWidth(size_t)``](#void-__lsan_printstatswithwidthsize_t).

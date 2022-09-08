@@ -9,15 +9,21 @@ If this value is set to `true`, normal messages are printed to the standard outp
 the standard error stream is also used for normal messages.  
 Defaults to `false`.
 
+Added in version ``1.1``.
+
 ### ``extern bool __lsan_printFormatted``
 If this value is set to `true`, ANSII escape codes are used to format the output of this sanitizer.
 Otherwise, the output is not formatted using escape codes.  
 Defaults to `true`.
 
+Added in version ``1.1``.
+
 ### ``extern bool __lsan_printLicense``
 If this value is set to `true`, the license informations are printed upon normal termination of the
 program.  
 Defaults to `true`.
+
+Added in version ``1.1``.
 
 ### ``extern bool __lsan_invalidCrash``
 If this value is set to `true`, the program is terminated when doing something invalid regarding the 
@@ -34,3 +40,10 @@ Defaults to `false`.
 ### ``extern bool __lsan_freeNull``
 If this value is set to `true`, a warning is issued when a `null` pointer is freed. It does not cause
 a termination of the program, regardless of [``__lsan_invalidCrash``](#extern-bool-__lsan_invalidcrash).
+
+### ``extern bool __lsan_trackMemory``
+If this value is set to `true`, the memory fragmentation can be analyzed. It should be set at the very
+beginning of the program in order to get realistic results.  
+Defaults to `false`.
+
+Added in version ``1.2``.
