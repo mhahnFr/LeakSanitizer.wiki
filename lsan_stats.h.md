@@ -42,7 +42,7 @@ Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmen
 Added in version **1.2**.
 
 ### ``bool __lsan_fragmentationStatsAvailable()``
-Returns whether the memory fragmentation statistics can be queried savely. If it returns false,
+Returns whether the memory fragmentation statistics can be queried savely. If it returns `false`,
 the statistics can be queried regardless without crash, but they might be wrong.
 
 Added in version **1.2**.
