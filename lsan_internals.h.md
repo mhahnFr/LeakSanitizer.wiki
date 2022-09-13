@@ -47,3 +47,17 @@ beginning of the program in order to get realistic results.
 Defaults to `false`.
 
 Added in version **1.2**.
+
+### ``extern size_t __lsan_leakCount``
+This value defines the count of leaks that are printed at the exit of the program. If more leaks are detected,
+the first leaks are printed and a message about the truncation is also printed.  
+Defaults to `100`.
+
+Added in version **1.3**.
+
+### ``extern int __lsan_callstackSize``
+This value defines the number of functions that are printed in a callstack. If there are more functions in such
+a callstack message about the truncation is printed.  
+Defaults to `20`.
+
+Added in version **1.3**.
