@@ -57,7 +57,7 @@ Added in version **1.3**.
 
 ### ``extern int __lsan_callstackSize``
 This value defines the number of functions that are printed in a callstack. If there are more functions in such
-a callstack message about the truncation is printed.  
+a callstack a message about the truncation is printed.  
 Defaults to `20`.
 
 Added in version **1.3**.
