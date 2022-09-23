@@ -25,6 +25,11 @@ Defaults to `true`.
 
 Added in version **1.1**.
 
+### ``extern bool __lsan_printWebsite``
+If this value is set to `true`, the link to the home page of the LeakSanitizer is printed.
+
+Added in version **1.4**.
+
 ### ``extern bool __lsan_invalidCrash``
 If this value is set to `true`, the program is terminated when doing something invalid regarding the 
 memory management.  
