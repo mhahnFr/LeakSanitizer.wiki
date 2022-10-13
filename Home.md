@@ -5,8 +5,10 @@ Here you can find all informations about the LeakSanitizer as well as the docume
 - Sending a ``SIGUSR2`` prints a callstack where the signal has been received.
 - More about signal handlers [[here|Signal handlers]].
 
-The statistic can be queried inside of your program, refer to the [[documentation of lsan_stats.h|lsan_stats.h]].  
-Example:
+### Statistics
+The statistic can be queried inside of your program, refer to the [[documentation of lsan_stats.h|lsan_stats.h]].
+
+**Example**:
 ```C
 #include <lsan_stats.h>
 
@@ -19,10 +21,12 @@ int main() {
 }
 ```
 
+### Adjustments
 The warnings and errors displayed by this library can also be adjusted, refer to the [[documentation of lsan_internals.h|lsan_internals.h]].
 
-The values inside that header should be adjusted directly after startup of the program.  
-Example:
+The values inside that header should be adjusted directly after startup of the program.
+
+**Example**:
 ```C
 #include <lsan_internals.h>
 
