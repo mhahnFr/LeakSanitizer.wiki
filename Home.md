@@ -8,29 +8,29 @@ Here you can find all informations about the LeakSanitizer as well as the docume
 ### Statistics
 The statistic can be queried inside of your program, refer to the [[documentation of lsan_stats.h|lsan_stats.h]].
 
-**Example**:
-```C
-#include <lsan_stats.h>
-
-int main() {
-    void * pointer = malloc(150);
-    
-    __lsan_printStats();
-    
-    __lsan_printFragmentationStats();
-}
-```
+> **Example**:
+> ```C
+> #include <lsan_stats.h>
+> 
+> int main() {
+>     void * pointer = malloc(150);
+>     
+>     __lsan_printStats();
+>     
+>     __lsan_printFragmentationStats();
+> }
+> ```
 
 ### Adjustments
 The warnings and errors displayed by this library can also be adjusted, refer to the [[documentation of lsan_internals.h|lsan_internals.h]].
 
 The values inside that header should be adjusted directly after startup of the program.
 
-**Example**:
-```C
-#include <lsan_internals.h>
-
-int main() {
-    __lsan_leakCount = 50;
-}
-```
+> **Example**:
+> ```C
+> #include <lsan_internals.h>
+> 
+> int main() {
+>     __lsan_leakCount = 50;
+> }
+> ```

@@ -67,17 +67,17 @@ This function already checks for the availability of the memory statistics using
 [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable) and guarantees
 to _not_ crash the program, even in the case th memory fragmentation statistics are unavailable.
 
-Example:
-```
-Stats of the memory fragmentation so far:
-97587 objects in the heap, peek 120463, 415640 deleted objects.
-
-5.49 MiB currently used, peek 7.25 MiB.
-[=...................................................=....======.....====.==========================.] of 13.55 MiB total
-
-97587 objects currently in the heap, peek 120463 objects.
-[=.=.=.=..=.===..============.........=========.=====================================================] of 122854 objects total
-```
+> **Example**:
+> ```
+> Stats of the memory fragmentation so far:
+> 97587 objects in the heap, peek 120463, 415640 deleted objects.
+> 
+> 5.49 MiB currently used, peek 7.25 MiB.
+> [=...................................................=....======.....====.==========================.] of 13.55 MiB total
+> 
+> 97587 objects currently in the heap, peek 120463 objects.
+> [=.=.=.=..=.===..============.........=========.=====================================================] of 122854 objects total
+> ```
 
 Added in version **1.2**.
 
@@ -100,17 +100,17 @@ This function already checks for the availability of the memory fragmentation st
 [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable) and guarantees
 to not crash the program, even in the case the memory fragmentation statistics are unavailable.
 
-Example with a width of `65`:
-```
-Stats of the memory fragmentation so far:
-97587 objects in the heap, peek 120463, 415640 deleted objects.
-
-5.49 MiB currently used, peek 7.25 MiB.
-[=....................................====...=====================] of 13.55 MiB total
-
-97587 objects currently in the heap, peek 120463 objects.
-[===.=..=..========......======.==================================] of 122854 objects total
-```
+> **Example** with a width of `65`:
+> ```
+> Stats of the memory fragmentation so far:
+> 97587 objects in the heap, peek 120463, 415640 deleted objects.
+> 
+> 5.49 MiB currently used, peek 7.25 MiB.
+> [=....................................====...=====================] of 13.55 MiB total
+> 
+> 97587 objects currently in the heap, peek 120463 objects.
+> [===.=..=..========......======.==================================] of 122854 objects total
+> ```
 
 Added in version **1.2**.
 
@@ -123,17 +123,17 @@ is set to `true`. This function already checks for the availability of the memor
 function [``__lsan_statsAvailable()``](#bool-__lsan_statsavailable), and guarantees to _not_
 crash the program, even in the case the memory statistics are unavailable.
 
-Example:
-```
-Stats of the memory usage so far:
-297 objects in the heap, peek 661, 485 deleted objects.
-
-7.72 MiB currently used, peek 7.72 MiB.
-[====================================================================================================] of 7.72 MiB peek
-
-297 objects currently in the heap, peek 661 objects.
-[=============================================.......................................................] of 661 objects peek
-```
+> **Example**:
+> ```
+> Stats of the memory usage so far:
+> 297 objects in the heap, peek 661, 485 deleted objects.
+> 
+> 7.72 MiB currently used, peek 7.72 MiB.
+> [====================================================================================================] of 7.72 MiB peek
+> 
+> 297 objects currently in the heap, peek 661 objects.
+> [=============================================.......................................................] of 661 objects peek
+> ```
 
 ### ``void __lsan_printStatsWithWidth(size_t)``
 Prints the statistics of the allocations. The size of the bar is specified by the given argument. The output
@@ -143,14 +143,14 @@ is set to `true`. This function already checks for the availability of the memor
 [``__lsan_statsAvailable()``](#bool-__lsan_statsavailable), and guarantees to _not_ crash the program,
 even in the case the memory statistics are unavailable.
 
-Example with a width of `65`:
-```
-Stats of the memory usage so far:
-299 objects in the heap, peek 661, 565 deleted objects.
-
-7.72 MiB currently used, peek 7.72 MiB.
-[=================================================================] of 7.72 MiB peek
-
-299 objects currently in the heap, peek 661 objects.
-[==============================...................................] of 661 objects peek
-```
+> **Example** with a width of `65`:
+> ```
+> Stats of the memory usage so far:
+> 299 objects in the heap, peek 661, 565 deleted objects.
+> 
+> 7.72 MiB currently used, peek 7.72 MiB.
+> [=================================================================] of 7.72 MiB peek
+> 
+> 299 objects currently in the heap, peek 661 objects.
+> [==============================...................................] of 661 objects peek
+> ```
