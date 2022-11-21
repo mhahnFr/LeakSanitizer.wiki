@@ -34,3 +34,17 @@ The values inside that header should be adjusted directly after startup of the p
 >     __lsan_leakCount = 50;
 > }
 > ```
+
+### Invalid `free`s
+The LeakSanitizer can also help to find invalid `free`s.
+
+To do so, eneable the `__lsan_invalidFree` and disable the `__lsan_invalidCrash`:
+
+> ```C
+> #include <lsan_internals.h>
+>
+> int main() {
+>     __lsan_invalidFree  = true;
+>     __lsan_invalidCrash = false;
+> }
+> ```
