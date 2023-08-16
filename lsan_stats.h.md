@@ -5,7 +5,7 @@ Defaults to `false`. Setting it to `true` will cause the sanitizer to print the 
 termination of the program.
 
 ### ``size_t __lsan_getTotalMallocs()``
-Returns the total count of alloctions ever registered by the sanitizer.
+Returns the total count of allocations ever registered by the sanitizer.
 
 ### ``size_t __lsan_getTotalBytes()``
 Returns the total count of allocated bytes ever registered by the sanitizer.
@@ -26,33 +26,33 @@ Returns the highest count of objects in the heap at the same time.
 Returns the highest count of bytes in the heap at the same time.
 
 ### ``bool __lsan_statsAvailable()``
-**_Deprecated:_ since version 1.5, please refer to **[``__lsan_statsActive``]()**.  
-_Will be removed in version 2._**
+**_Deprecated:_** since version 1.5, please refer to [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Will be removed in version 2._**
 
-Returns whether the memory statistics can be queried savely. If it returns `false`, but the
+Returns whether the memory statistics can be queried safely. If it returns `false`, but the
 memory statistics are queried regardless, the sanitizer might crash.
 
 Added in version **1.1**.
 
 ### ``bool __lsan_fStatsAvailable()``
-**_Deprecated:_ since version 1.5, replaced by **[``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive)**.  
-_Will be removed in version 2._**
+**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Will be removed in version 2._**
 
 Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
 
 Added in version **1.2**.
 
 ### ``bool __lsan_fragStatsAvailable()``
-**_Deprecated:_ since version 1.5, replaced by **[``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive)**.  
-_Will be removed in version 2._**
+**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Will be removed in version 2._**
 
 Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
 
 Added in version **1.2**.
 
 ### ``bool __lsan_fragmentationStatsAvailable()``
-**_Deprecated:_ since version 1.5, replaced by **[``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive)**.  
-_Will be removed in version 2._**
+**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Will be removed in version 2._**
 
 Returns whether the memory fragmentation statistics can be queried savely. If it returns `false`,
 the statistics can be queried regardless without crash, but they might be wrong.
@@ -73,7 +73,7 @@ Added in version **1.2**.
 Prints the statistics of the memory fragmentation. The bar has a size of 100 characters, it can be
 adjusted by using [``__lsan_printFragmentationWithWidth(size_t)``](#void-__lsan_printfragmentationstatswithwidthsize_t).
 The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing. The byte amounts are printed human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is used for the printing. The byte amounts are printed human-readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
 is set to `true`.  
 This function already checks for the availability of the memory statistics using the function
 [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable) and guarantees
@@ -106,7 +106,7 @@ Added in version **1.2**.
 ### ``void __lsan_printFragmentationStatsWithWidth(size_t)``
 Prints the statistics of the memory fragmentation. The size of the bar is specified by the given argument.
 The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing. The byte amounts are printed human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is used for the printing. The byte amounts are printed human-readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
 is set to `true`.  
 This function already checks for the availability of the memory fragmentation statistics using th function
 [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable) and guarantees
@@ -130,7 +130,7 @@ Added in version **1.2**.
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
 using [``__lsan_printStatsWithWidth(size_t)``](#void-__lsan_printstatswithwidthsize_t).
 The output stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing. The byte amounts are printed human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is used for the printing. The byte amounts are printed human-readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
 is set to `true`. This function already checks for the availability of the memory statistics using the
 function [``__lsan_statsAvailable()``](#bool-__lsan_statsavailable), and guarantees to _not_
 crash the program, even in the case the memory statistics are unavailable.
@@ -150,7 +150,7 @@ crash the program, even in the case the memory statistics are unavailable.
 ### ``void __lsan_printStatsWithWidth(size_t)``
 Prints the statistics of the allocations. The size of the bar is specified by the given argument. The output
 stream defined by [``__lsan_printCout``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout)
-is used for the printing. The byte amounts are printed in a human readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
+is used for the printing. The byte amounts are printed in a human-readable if [``__lsan_humanPrint``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint)
 is set to `true`. This function already checks for the availability of the memory statistics using the function
 [``__lsan_statsAvailable()``](#bool-__lsan_statsavailable), and guarantees to _not_ crash the program,
 even in the case the memory statistics are unavailable.

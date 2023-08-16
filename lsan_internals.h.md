@@ -5,7 +5,7 @@ If this value is set to `true`, the byte amounts are printed in a human friendly
 Defaults to `true`.
 
 ### ``extern bool __lsan_printCout``
-If this value is set to `true`, normal messages are printed to the standard output stream. Otherwise
+If this value is set to `true`, normal messages are printed to the standard output stream. Otherwise,
 the standard error stream is also used for normal messages.  
 Defaults to `false`.
 
@@ -46,8 +46,8 @@ If this value is set to `true`, a warning is issued when a `null` pointer is fre
 a termination of the program, regardless of [``__lsan_invalidCrash``](#extern-bool-__lsan_invalidcrash).
 
 ### ``extern bool __lsan_trackMemory``
-**_Deprecated_ since version 1.5: replaced by **[``__lsan_statsActive``](#extern-bool-__lsan_statsActive)**.  
-_Will be removed in version 2. _**
+**_Deprecated_** since version 1.5: replaced by [``__lsan_statsActive``](#extern-bool-__lsan_statsActive).  
+**_Will be removed in version 2_**.
 
 If this value is set to `true`, the memory fragmentation can be analyzed. It should be set at the very
 beginning of the program in order to get realistic results.  
