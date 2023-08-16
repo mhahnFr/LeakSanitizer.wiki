@@ -20,8 +20,7 @@ Added in version **1.1**.
 
 ### ``extern bool __lsan_printLicense``
 If this value is set to `true`, the license informations are printed upon normal termination of the
-program.  
-Defaults to `true`.
+program.
 
 Added in version **1.1**.
 
@@ -47,11 +46,22 @@ If this value is set to `true`, a warning is issued when a `null` pointer is fre
 a termination of the program, regardless of [``__lsan_invalidCrash``](#extern-bool-__lsan_invalidcrash).
 
 ### ``extern bool __lsan_trackMemory``
+**_Deprecated_ since version 1.5: replaced by **[``__lsan_statsActive``](#extern-bool-__lsan_statsActive)**.  
+_Will be removed in version 2. _**
+
 If this value is set to `true`, the memory fragmentation can be analyzed. It should be set at the very
 beginning of the program in order to get realistic results.  
 Defaults to `false`.
 
 Added in version **1.2**.
+
+### ``extern bool __lsan_statsActive``
+If this value is set to `true`, the memory allocation statistics can be analyzed.
+
+It should be set at the very beginning of the program in order to get realistic results.  
+Defaults to `false`.
+
+Added in version **1.5**.
 
 ### ``extern size_t __lsan_leakCount``
 This value defines the count of leaks that are printed at the exit of the program. If more leaks are detected,
