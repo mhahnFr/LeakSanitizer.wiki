@@ -26,7 +26,7 @@ Returns the highest count of objects in the heap at the same time.
 Returns the highest count of bytes in the heap at the same time.
 
 ### ``bool __lsan_statsAvailable()``
-**_Deprecated:_** since version 1.5, please refer to [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Deprecated:_** since version 1.5, please refer to [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsactive).  
 **_Will be removed in version 2._**
 
 Returns whether the memory statistics can be queried safely. If it returns `false`, but the
@@ -35,7 +35,7 @@ memory statistics are queried regardless, the sanitizer might crash.
 Added in version **1.1**.
 
 ### ``bool __lsan_fStatsAvailable()``
-**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsactive).  
 **_Will be removed in version 2._**
 
 Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
@@ -43,7 +43,7 @@ Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmen
 Added in version **1.2**.
 
 ### ``bool __lsan_fragStatsAvailable()``
-**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsactive).  
 **_Will be removed in version 2._**
 
 Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmentationstatsavailable).
@@ -51,7 +51,7 @@ Abbreviation for [``__lsan_fragmentationStatsAvailable()``](#bool-__lsan_fragmen
 Added in version **1.2**.
 
 ### ``bool __lsan_fragmentationStatsAvailable()``
-**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsActive).  
+**_Deprecated:_** since version 1.5, replaced by [``__lsan_statsActive``](https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsactive).  
 **_Will be removed in version 2._**
 
 Returns whether the memory fragmentation statistics can be queried savely. If it returns `false`,
