@@ -46,7 +46,7 @@ If this value is set to `true`, a warning is issued when a `null` pointer is fre
 a termination of the program, regardless of [``__lsan_invalidCrash``](#extern-bool-__lsan_invalidcrash).
 
 ### ``extern bool __lsan_trackMemory``
-**_Deprecated_** since version 1.5: replaced by [``__lsan_statsActive``](#extern-bool-__lsan_statsActive).  
+**_Deprecated_** since version 1.5: replaced by [``__lsan_statsActive``](#extern-bool-__lsan_statsactive).  
 **_Will be removed in version 2_**.
 
 If this value is set to `true`, the memory fragmentation can be analyzed. It should be set at the very
