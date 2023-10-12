@@ -1,6 +1,6 @@
 The wiki of the [LeakSanitizer].
 
-Copyright (C) 2022 [mhahnFr](https://www.github.com/mhahnFr)
+Copyright (C) 2022 - 2023 [mhahnFr](https://www.github.com/mhahnFr)
 
 This file is part of the wiki of the [LeakSanitizer]. This wiki is free documentation:
 you can redistribute it and/or modify it under the terms of the
