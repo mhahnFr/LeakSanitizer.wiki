@@ -1,6 +1,9 @@
 In this header, all statistics about the allocations can be queried.
 
 ### ``extern bool __lsan_printStatsOnExit``
+**_Deprecated_** since version 1.7: This option is no longer supported.  
+**_Will be removed in version 2._**
+
 Defaults to `false`. Setting it to `true` will cause the sanitizer to print the statistics upon normal
 termination of the program.
 
