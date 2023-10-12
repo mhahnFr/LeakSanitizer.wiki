@@ -1,4 +1,4 @@
-Here you can find all informations about the LeakSanitizer as well as the documentation of the source code.
+Here you can find all information about the LeakSanitizer as well as the documentation of the source code.
 
 ## The features
 - Sending a ``SIGUSR1`` prints statistics of the current memory usage.
@@ -6,7 +6,7 @@ Here you can find all informations about the LeakSanitizer as well as the docume
 - More about signal handlers [[here|Signal handlers]].
 
 ### Statistics
-The statistic can be queried inside of your program, refer to the [[documentation of lsan_stats.h|lsan_stats.h]].
+The statistic can be queried inside your program, refer to the [[documentation of lsan_stats.h|lsan_stats.h]].
 
 > **Example**:
 > ```C
