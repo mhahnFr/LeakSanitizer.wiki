@@ -23,9 +23,8 @@ using that callstack.
 > **Example**:
 > ```
 > The current callstack:
-> In: callstackSignal(int)
-> at: _sigtramp + 29
-> at: renderer_draw_coloured_point + 437
+> At: _sigtramp + 29
+> in: renderer_draw_coloured_point + 437
 > at: renderer_draw_line + 192
 > at: renderer_draw_core + 618
 > at: renderer_draw + 109
@@ -56,8 +55,8 @@ The faulty address is also printed.
 > **Example**:
 > ```
 > Segmentation fault on address 0x20!
-> In: _sigtramp + 29
-> at: generate_read_file + 222
+> At: _sigtramp + 29
+> in: generate_read_file + 222
 > at: generate_parse_arguments + 25
 > at: main + 47
 > at: start + 1
