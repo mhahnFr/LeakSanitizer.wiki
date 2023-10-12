@@ -63,6 +63,13 @@ Defaults to `false`.
 
 Added in version **1.5**.
 
+### ``extern bool __lsan_printExitPoint``
+If this value is set to `true`, a callstack of the exit point is printed upon regular termination.
+
+Defaults to `false`.
+
+Added in version **1.7**.
+
 ### ``extern size_t __lsan_leakCount``
 This value defines the count of leaks that are printed at the exit of the program. If more leaks are detected,
 the first leaks are printed and a message about the truncation is also printed.  
@@ -70,9 +77,17 @@ Defaults to `100`.
 
 Added in version **1.3**.
 
-### ``extern int __lsan_callstackSize``
+### ``extern size_t __lsan_callstackSize``
 This value defines the number of functions that are printed in a callstack. If there are more functions in such
 a callstack a message about the truncation is printed.  
 Defaults to `20`.
 
 Added in version **1.3**.
+
+### ``extern size_t __lsan_firstPartyThreshold``
+This value defines the number of first party frames upon which callstacks are considered to be first party.
+
+Up to this amount of frames callstacks are considered to be user initiated.  
+Defaults to `3`.
+
+Added in version **1.7**.
