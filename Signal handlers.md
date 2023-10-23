@@ -1,5 +1,21 @@
 The LeakSanitizer adds a few signal handlers to your program.
 
+### SIGSEGV and SIGBUS
+Upon receipt of a memory violation signal, the program is terminated and the callstack of the violation is printed.
+The faulty address is also printed.
+
+> **Example**:
+> ```
+> Segmentation fault on address 0x20!
+> At: _sigtramp + 29
+> in: generate_read_file + 222
+> at: generate_parse_arguments + 25
+> at: main + 47
+> at: start + 1
+> 
+> libc++abi.dylib: terminating
+> ```
+
 ### SIGUSR1
 The ``SIGUSR1`` causes the current memory statistics to be printed. It shows you the amount of the currently
 allocated objects and the amount of the currently allocated bytes as well as their peek values.
@@ -46,20 +62,4 @@ using that callstack.
 > at: onApplicationFinishedLaunching + 393
 > at: main + 109
 > at: start + 1
-> ```
-
-### SIGSEGV and SIGBUS
-Upon receipt of a memory violation signal, the program is terminated and the callstack of the violation is printed.
-The faulty address is also printed.
-
-> **Example**:
-> ```
-> Segmentation fault on address 0x20!
-> At: _sigtramp + 29
-> in: generate_read_file + 222
-> at: generate_parse_arguments + 25
-> at: main + 47
-> at: start + 1
-> 
-> libc++abi.dylib: terminating
 > ```
