@@ -70,6 +70,14 @@ Defaults to `false`.
 
 Added in version **1.7**.
 
+### `extern bool __lsan_printBinaries`
+If this value is set to `true` the name of the binary file a given callstack frame comes from is
+printed as well.
+
+Defaults to `true`.
+
+Added in version **v1.8**.
+
 ### ``extern size_t __lsan_leakCount``
 This value defines the count of leaks that are printed at the exit of the program. If more leaks are detected,
 the first leaks are printed and a message about the truncation is also printed.  
