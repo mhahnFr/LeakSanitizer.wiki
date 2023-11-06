@@ -99,3 +99,10 @@ Up to this amount of frames callstacks are considered to be user initiated.
 Defaults to `3`.
 
 Added in version **1.7**.
+
+### `extern const char * __lsan_firstPartyRegex`
+This string defines the regular expression which matching binary file names are considered to be first party.
+
+This regular expression is applied to the absolute path of the binary file names.
+
+Added in version **1.8**.
