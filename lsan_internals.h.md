@@ -78,6 +78,13 @@ Defaults to `true`.
 
 Added in version **v1.8**.
 
+### `extern bool __lsan_relativePaths`
+If this value is set to `true` the printed file paths are allowed to be relative paths.
+
+Defaults to `true`.
+
+Added in version **v1.8**.
+
 ### `extern size_t __lsan_leakCount`
 This value defines the count of leaks that are printed at the exit of the program. If more leaks are detected,
 the first leaks are printed and a message about the truncation is also printed.  
