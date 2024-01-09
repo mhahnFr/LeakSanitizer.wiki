@@ -19,12 +19,18 @@ Defaults to `true`.
 Added in version **1.1**.
 
 ### `extern bool __lsan_printLicense`
+**_Deprecated_** since version 1.8: This option is no longer supported.  
+**_Will be removed in version 2_**.
+
 If this value is set to `true`, the license information is printed upon normal termination of the
 program.
 
 Added in version **1.1**.
 
 ### `extern bool __lsan_printWebsite`
+**_Deprecated_** since version 1.8: This option is no longer supported.  
+**_Will be removed in version 2_**.
+
 If this value is set to `true`, the link to the home page of the LeakSanitizer is printed.
 
 Added in version **1.4**.
@@ -43,7 +49,8 @@ Defaults to `false`.
 
 ### `extern bool __lsan_freeNull`
 If this value is set to `true`, a warning is issued when a `null` pointer is freed. It does not cause
-a termination of the program, regardless of [`__lsan_invalidCrash`](#extern-bool-__lsan_invalidcrash).
+a termination of the program, regardless of [`__lsan_invalidCrash`](#extern-bool-__lsan_invalidcrash).  
+Defaults to `false`.
 
 ### `extern bool __lsan_trackMemory`
 **_Deprecated_** since version 1.5: replaced by [`__lsan_statsActive`](#extern-bool-__lsan_statsactive).  
