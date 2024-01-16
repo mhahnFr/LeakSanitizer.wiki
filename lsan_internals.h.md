@@ -85,6 +85,14 @@ Defaults to `true`.
 
 Added in version **v1.8**.
 
+### `extern bool __lsan_printFunctions`
+If this value is set to `false` the function names are omitted if source file and line number information
+is available.
+
+Defaults to `true`.
+
+Added in version **v1.8**.
+
 ### `extern bool __lsan_relativePaths`
 If this value is set to `true` the printed file paths are allowed to be relative paths.
 

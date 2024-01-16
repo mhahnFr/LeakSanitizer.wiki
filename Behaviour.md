@@ -11,6 +11,7 @@ The LeakSanitizer allows you to adjust its behaviour using a set of variables.
 | `LSAN_STATS_ACTIVE`          | `__lsan_statsActive`         | v1.5  | `bool`         | Whether to activate the statistical bookkeeping.                                                                  |
 | `LSAN_PRINT_EXIT_POINT`      | `__lsan_printExitPoint`      | v1.7  | `bool`         | Printing the callstack of the exit point.                                                                         |
 | `LSAN_PRINT_BINARIES`        | `__lsan_printBinaries`       | v1.8  | `bool`         | Printing the binary file names of a callstack frame.                                                              |
+| `LSAN_PRINT_FUNCTIONS`       | `__lsan_printFunctions`      | v1.8  | `bool`         | Forcing function names to be printed.                                                                             |
 | `LSAN_RELATIVE_PATHS`        | `__lsan_relativePaths`       | v1.8  | `bool`         | Allowing relative paths to be printed.                                                                            |
 | `LSAN_ZERO_ALLOCATION`       | `__lsan_zeroAllocation`      | v1.8  | `bool`         | Issuing a warning if zero bytes are allocated.                                                                    |
 | `LSAN_LEAK_COUNT`            | `__lsan_leakCount`           | v1.3  | `size_t`       | Defines the maximum number of leaks printed.                                                                      |
