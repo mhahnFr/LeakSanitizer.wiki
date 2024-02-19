@@ -1,8 +1,10 @@
 The LeakSanitizer adds a few signal handlers to your program.
 
-### SIGSEGV and SIGBUS
-Upon receipt of a memory violation signal, the program is terminated and the callstack of the violation is printed.
-The faulty address is also printed.
+Signal handlers installed by your program take precedence over the LeakSanitizer's handlers.
+
+### Deadly signals
+Upon receipt of a deadly signal, the program is terminated and the callstack of the receiving point is printed.
+The faulty address is also printed if available.
 
 > **Example**:
 > ```
@@ -15,6 +17,24 @@ The faulty address is also printed.
 > 
 > libc++abi.dylib: terminating
 > ```
+
+#### Caught deadly signals
+- `SIGSEGV`
+- `SIGABRT`
+- `SIGTERM`
+- `SIGALRM`
+- `SIGPIPE`
+- `SIGFPE`
+- `SIGILL`
+- `SIGQUIT`
+- `SIGHUP`
+- `SIGBUS`
+- `SIGXFSZ`
+- `SIGXCPU`
+- `SIGSYS`
+- `SIGVTALRM`
+- `SIGPROF`
+- `SIGTRAP`
 
 ### SIGUSR1
 The ``SIGUSR1`` causes the current memory statistics to be printed. It shows you the amount of the currently

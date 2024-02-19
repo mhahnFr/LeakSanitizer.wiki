@@ -51,11 +51,11 @@ Read the documentation of the full set of functions [here][2].
 > ```
 
 ### Signal handlers
-| Signal               | Action                                                  |
-|----------------------|---------------------------------------------------------|
-| `SIGSEGV` & `SIGBUS` | Caught and the stacktrace of the crash will be printed. |
-| `SIGUSR1`            | Printing the current memory statistics.                 |
-| `SIGUSR2`            | Printing a stacktrace where the signal was received.    |
+| Signal        | Action                                               |
+|---------------|------------------------------------------------------|
+| `SIGUSR1`     | Printing the current memory statistics.              |
+| `SIGUSR2`     | Printing a stacktrace where the signal was received. |
+| Deadly signal | Caught and a stacktrace of the crash is printed.     |
 
 More about signal handlers [here][3].
 
