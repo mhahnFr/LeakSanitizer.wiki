@@ -8,14 +8,13 @@ The faulty address is also printed if available.
 
 > **Example**:
 > ```
-> Segmentation fault on address 0x20!
-> At: _sigtramp + 29
-> in: generate_read_file + 222
-> at: generate_parse_arguments + 25
-> at: main + 47
-> at: start + 1
-> 
-> libc++abi.dylib: terminating
+> Segmentation fault (SIGSEGV) on address 0x0!
+> Address not existent (MAPERR).
+> In: (fdf) get_next_line (bonus/get_next_line_bonus.c:0:37)
+> at: (fdf) generate_read_file (model/generate.c:79:9)
+> at: (fdf) generate_parse_arguments (model/generate.c:21:17)
+> at: (fdf) main (main.c:24:10)
+> at: (/usr/lib/dyld) start + 1903
 > ```
 
 #### Caught deadly signals
@@ -59,27 +58,24 @@ using that callstack.
 > **Example**:
 > ```
 > The current callstack:
-> At: _sigtramp + 29
-> in: renderer_draw_coloured_point + 437
-> at: renderer_draw_line + 192
-> at: renderer_draw_core + 618
-> at: renderer_draw + 109
-> at: delegate_render_frame + 110
-> at: do_loop_hook2 + 34
-> at: __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__ + 20
-> at: __CFRunLoopDoTimer + 859
-> at: __CFRunLoopDoTimers + 322
-> at: __CFRunLoopRun + 1871
-> at: CFRunLoopRunSpecific + 462
-> at: RunCurrentEventLoopInMode + 292
-> at: ReceiveNextEventCommon + 584
-> at: ReceiveNextEventCommon + 584
-> at: _BlockUntilNextEventMatchingListInModeWithFilter + 64
-> at: _DPSNextEvent + 883
-> at: -[NSApplication(NSEvent) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 1352
-> at: -[NSApplication run] + 658
-> at: mlx_loop + 153
-> at: onApplicationFinishedLaunching + 393
-> at: main + 109
-> at: start + 1
+> In: (fdf) renderer_draw_line (renderer/renderer_draw.c:46:6)
+> at: (fdf) renderer_draw_core (renderer/renderer_draw.c:97:3)
+> at: (fdf) renderer_draw (renderer/renderer_draw.c:24:4)
+> at: (fdf) delegate_render_frame (renderer/renderer.c:14:2)
+> at: (libmlx.dylib) do_loop_hook2 (mlx_init_loop.m:16:3)
+> at: (/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation) __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__ + 20
+> at: (/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation) __CFRunLoopDoTimer + 807
+> at: (/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation) __CFRunLoopDoTimers + 285
+> at: (/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation) __CFRunLoopRun + 2206
+> at: (/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation) CFRunLoopRunSpecific + 560
+> at: (/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox) RunCurrentEventLoopInMode + 292
+> at: (/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox) ReceiveNextEventCommon + 657
+> at: (/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox) _BlockUntilNextEventMatchingListInModeWithFilter + 64
+> at: (/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit) _DPSNextEvent + 858
+> at: (/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit) -[NSApplication(NSEvent) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 1214
+> at: (/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit) -[NSApplication run] + 586
+> at: (libmlx.dylib) mlx_loop (mlx_init_loop.m:104:3)
+> at: (fdf) onApplicationFinishedLaunching (delegate/app_delegate.c:36:2)
+> at: (fdf) main (main.c:32:10)
+> at: (/usr/lib/dyld) start + 1903
 > ```
