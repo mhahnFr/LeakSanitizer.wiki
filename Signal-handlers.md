@@ -52,7 +52,7 @@ allocated objects and the amount of the currently allocated bytes as well as the
 > ```
 
 ### SIGUSR2
-The ``SIGUSR2`` causes the callstack of the signal handler to be print. One can easily see what the program is actually doing
+The ``SIGUSR2`` causes the callstack of the signal handler to be printed. One can easily see what the application is currently doing
 using that callstack.
 
 > **Example**:
