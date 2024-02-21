@@ -91,6 +91,7 @@ adjusted by using [`__lsan_printFragmentationWithWidth(size_t)`][4]. The output 
 This function already checks for the availability of the memory statistics using [`__lsan_statsActive`][1]
 and guarantees to _not_ crash the program, even in the case th memory fragmentation statistics are unavailable.
 
+> [!TIP]
 > **Example**:
 > ```
 > Stats of the memory fragmentation so far:
@@ -125,6 +126,7 @@ human-readable if [`__lsan_humanPrint`][6] is set to `true`.
 This function already checks for the availability of the memory fragmentation statistics using [`__lsan_statsActive`][1]
 and guarantees to not crash the program, even in the case the memory fragmentation statistics are unavailable.
 
+> [!TIP]
 > **Example** with a width of `65`:
 > ```
 > Stats of the memory fragmentation so far:
