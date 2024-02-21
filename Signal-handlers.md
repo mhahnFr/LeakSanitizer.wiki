@@ -6,6 +6,7 @@ Signal handlers installed by your program take precedence over the LeakSanitizer
 Upon receipt of a deadly signal, the program is terminated and the callstack of the receiving point is printed.
 The faulty address is also printed if available.
 
+> [!TIP]
 > **Example**:
 > ```
 > Segmentation fault (SIGSEGV) on address 0x0!
@@ -39,6 +40,7 @@ The faulty address is also printed if available.
 The ``SIGUSR1`` causes the current memory statistics to be printed. It shows you the amount of the currently
 allocated objects and the amount of the currently allocated bytes as well as their peek values.
 
+> [!TIP]
 > **Example**:
 > ```
 > Stats of the memory usage so far:
@@ -55,6 +57,7 @@ allocated objects and the amount of the currently allocated bytes as well as the
 The ``SIGUSR2`` causes the callstack of the signal handler to be printed. One can easily see what the application is currently doing
 using that callstack.
 
+> [!TIP]
 > **Example**:
 > ```
 > The current callstack:

@@ -12,12 +12,12 @@ or as environment variables.
 
 All available variables can be found [here][4].
 
-> **Example**:
+> [!TIP]
+> - **Example**:
 > ```shell
 > LSAN_LEAK_COUNT=100 ./a.out
 > ```
-
-> **Example** using the **C** API:
+> - **Example** using the **C** API:
 > ```C
 > #include <lsan_internals.h>
 > 
@@ -33,6 +33,7 @@ Activate the statistics using `LSAN_STATS_ACTIVE` or `__lsan_statsActive` as des
 
 Read the documentation of the full set of functions [here][2].
 
+> [!TIP]
 > **Example** of printing the statistics:
 > ```C
 > #include <string.h>         // For strdup(...)
@@ -70,7 +71,8 @@ To do so enable `LSAN_INVALID_FREE` and `LSAN_STATS_ACTIVE` and deactivate
 LSAN_INVALID_FREE=true LSAN_STATS_ACTIVE=true LSAN_INVALID_CRASH=false ./a.out
 ```
 
-> **Note**: This might lead to falsely detected invalid de-allocations.
+> [!WARNING]
+> This might lead to falsely detected invalid de-allocations.
 > 
 > If you chase an invalid de-allocation this might still be helpful, though.
 

@@ -1,8 +1,9 @@
 With the functions in this header, all statistics about the allocations can be queried.
 
 ### `extern bool __lsan_printStatsOnExit`
-**_Deprecated_** since version 1.7: This option is no longer supported.  
-**_Will be removed in version 2._**
+> [!WARNING]
+> **_Deprecated_** since version 1.7: This option is no longer supported.  
+> _Will be removed in version 2._
 
 Defaults to `false`. Setting it to `true` will cause the sanitizer to print the statistics upon normal
 termination of the program.
@@ -29,48 +30,58 @@ Returns the highest count of objects in the heap at the same time.
 Returns the highest count of bytes in the heap at the same time.
 
 ### `bool __lsan_statsAvailable()`
-**_Deprecated:_** since version 1.5, please refer to [`__lsan_statsActive`][1].  
-**_Will be removed in version 2._**
+> [!WARNING]
+> **_Deprecated:_** since version 1.5, please refer to [`__lsan_statsActive`][1].  
+> _Will be removed in version 2._
 
 Returns whether the memory statistics can be queried safely. If it returns `false`, but the
 memory statistics are queried regardless, the sanitizer might crash.
 
-Added in version **1.1**.
+> [!NOTE]
+> Added in version **1.1**.
 
 ### `bool __lsan_fStatsAvailable()`
-**_Deprecated:_** since version 1.5, replaced by [`__lsan_statsActive`][1].  
-**_Will be removed in version 2._**
+> [!WARNING]
+> **_Deprecated:_** since version 1.5, replaced by [`__lsan_statsActive`][1].  
+> _Will be removed in version 2._
 
 Abbreviation for [`__lsan_fragmentationStatsAvailable()`][2].
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `bool __lsan_fragStatsAvailable()`
-**_Deprecated:_** since version 1.5, replaced by [`__lsan_statsActive`][1].  
-**_Will be removed in version 2._**
+> [!WARNING]
+> **_Deprecated:_** since version 1.5, replaced by [`__lsan_statsActive`][1].  
+> _Will be removed in version 2._
 
 Abbreviation for [`__lsan_fragmentationStatsAvailable()`][2].
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `bool __lsan_fragmentationStatsAvailable()`
-**_Deprecated:_** since version 1.5, replaced by [`__lsan_statsActive`][1].  
-**_Will be removed in version 2._**
+> [!WARNING]
+> **_Deprecated:_** since version 1.5, replaced by [`__lsan_statsActive`][1].  
+> _Will be removed in version 2._
 
 Returns whether the memory fragmentation statistics can be queried safely. If it returns `false`,
 the statistics can be queried regardless without crash, but they might be wrong.
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printFStats()`
 Abbreviation for [`__lsan_printFragmentationStats()`][3].
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printFragStats()`
 Abbreviation for [`__lsan_printFragmentationStats()`][3].
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printFragmentationStats()`
 Prints the statistics of the memory fragmentation. The bar has a size of 100 characters, it can be
@@ -92,17 +103,20 @@ and guarantees to _not_ crash the program, even in the case th memory fragmentat
 > [=.=.=.=..=.===..============.........=========.=====================================================] of 122854 objects total
 > ```
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printFStatsWithWidth(size_t)`
 Abbreviation for [`__lsan_printFragmentationStatsWithWidth(size_t)`][4].
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printFragStatsWithWidth(size_t)`
 Abbreviation for [`__lsan_printFragmentationStatsWithWidth(size_t)`][4].
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printFragmentationStatsWithWidth(size_t)`
 Prints the statistics of the memory fragmentation. The size of the bar is specified by the given argument.
@@ -123,7 +137,8 @@ and guarantees to not crash the program, even in the case the memory fragmentati
 > [===.=..=..========......======.==================================] of 122854 objects total
 > ```
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `void __lsan_printStats()`
 Prints the statistics of the allocations. The bar has a size of 100 characters, it can be adjusted by
@@ -133,6 +148,7 @@ is set to `true`.
 This function already checks for the availability of the memory statistics using [`__lsan_statsActive`][1]
 and guarantees to _not_ crash the program, even in the case the memory statistics are unavailable.
 
+> [!TIP]
 > **Example**:
 > ```
 > Stats of the memory usage so far:
@@ -152,6 +168,7 @@ human-readable if [`__lsan_humanPrint`][6] is set to `true`.
 This function already checks for the availability of the memory statistics using [`__lsan_statsActive`][1] 
 and guarantees to _not_ crash the program, even in the case the memory statistics are unavailable.
 
+> [!TIP]
 > **Example** with a width of `65`:
 > ```
 > Stats of the memory usage so far:

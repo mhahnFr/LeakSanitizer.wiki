@@ -9,31 +9,37 @@ If this value is set to `true`, normal messages are printed to the standard outp
 the standard error stream is also used for normal messages.  
 Defaults to `false`.
 
-Added in version **1.1**.
+> [!NOTE]
+> Added in version **1.1**.
 
 ### `extern bool __lsan_printFormatted`
 If this value is set to `true`, ANSI escape codes are used to format the output of this sanitizer.
 Otherwise, the output is not formatted using escape codes.  
 Defaults to `true`.
 
-Added in version **1.1**.
+> [!NOTE]
+> Added in version **1.1**.
 
 ### `extern bool __lsan_printLicense`
-**_Deprecated_** since version 1.8: This option is no longer supported.  
-**_Will be removed in version 2_**.
+> [!WARNING]
+> **_Deprecated_** since version 1.8: This option is no longer supported.  
+> _Will be removed in version 2_.
 
 If this value is set to `true`, the license information is printed upon normal termination of the
 program.
 
-Added in version **1.1**.
+> [!NOTE]
+> Added in version **1.1**.
 
 ### `extern bool __lsan_printWebsite`
-**_Deprecated_** since version 1.8: This option is no longer supported.  
-**_Will be removed in version 2_**.
+> [!WARNING]
+> **_Deprecated_** since version 1.8: This option is no longer supported.  
+> _Will be removed in version 2_.
 
 If this value is set to `true`, the link to the home page of the LeakSanitizer is printed.
 
-Added in version **1.4**.
+> [!NOTE]
+> Added in version **1.4**.
 
 ### `extern bool __lsan_invalidCrash`
 If this value is set to `true`, the program is terminated when doing something invalid regarding the 
@@ -53,14 +59,16 @@ a termination of the program, regardless of [`__lsan_invalidCrash`](#extern-bool
 Defaults to `false`.
 
 ### `extern bool __lsan_trackMemory`
-**_Deprecated_** since version 1.5: replaced by [`__lsan_statsActive`](#extern-bool-__lsan_statsactive).  
-**_Will be removed in version 2_**.
+> [!WARNING]
+> **_Deprecated_** since version 1.5: replaced by [`__lsan_statsActive`](#extern-bool-__lsan_statsactive).  
+> _Will be removed in version 2_.
 
 If this value is set to `true`, the memory fragmentation can be analyzed. It should be set at the very
 beginning of the program in order to get realistic results.  
 Defaults to `false`.
 
-Added in version **1.2**.
+> [!NOTE]
+> Added in version **1.2**.
 
 ### `extern bool __lsan_statsActive`
 If this value is set to `true`, the memory allocation statistics can be analyzed.
@@ -68,14 +76,16 @@ If this value is set to `true`, the memory allocation statistics can be analyzed
 It should be set at the very beginning of the program in order to get realistic results.  
 Defaults to `false`.
 
-Added in version **1.5**.
+> [!NOTE]
+> Added in version **1.5**.
 
 ### `extern bool __lsan_printExitPoint`
 If this value is set to `true`, a callstack of the exit point is printed upon regular termination.
 
 Defaults to `false`.
 
-Added in version **1.7**.
+> [!NOTE]
+> Added in version **1.7**.
 
 ### `extern bool __lsan_printBinaries`
 If this value is set to `true` the name of the binary file a given callstack frame comes from is
@@ -83,7 +93,8 @@ printed as well.
 
 Defaults to `true`.
 
-Added in version **v1.8**.
+> [!NOTE]
+> Added in version **v1.8**.
 
 ### `extern bool __lsan_printFunctions`
 If this value is set to `false` the function names are omitted if source file and line number information
@@ -91,28 +102,32 @@ is available.
 
 Defaults to `true`.
 
-Added in version **v1.8**.
+> [!NOTE]
+> Added in version **v1.8**.
 
 ### `extern bool __lsan_relativePaths`
 If this value is set to `true` the printed file paths are allowed to be relative paths.
 
 Defaults to `true`.
 
-Added in version **v1.8**.
+> [!NOTE]
+> Added in version **v1.8**.
 
 ### `extern size_t __lsan_leakCount`
 This value defines the count of leaks that are printed at the exit of the program. If more leaks are detected,
 the first leaks are printed and a message about the truncation is also printed.  
 Defaults to `100`.
 
-Added in version **1.3**.
+> [!NOTE]
+> Added in version **1.3**.
 
 ### `extern size_t __lsan_callstackSize`
 This value defines the number of functions that are printed in a callstack. If there are more functions in such
 a callstack a message about the truncation is printed.  
 Defaults to `20`.
 
-Added in version **1.3**.
+> [!NOTE]
+> Added in version **1.3**.
 
 ### `extern size_t __lsan_firstPartyThreshold`
 This value defines the number of first party frames upon which callstacks are considered to be first party.
@@ -120,11 +135,13 @@ This value defines the number of first party frames upon which callstacks are co
 Up to this amount of frames callstacks are considered to be user initiated.  
 Defaults to `3`.
 
-Added in version **1.7**.
+> [!NOTE]
+> Added in version **1.7**.
 
 ### `extern const char * __lsan_firstPartyRegex`
 This string defines the regular expression which matching binary file names are considered to be first party.
 
 This regular expression is applied to the absolute path of the binary file names.
 
-Added in version **1.8**.
+> [!NOTE]
+> Added in version **1.8**.
