@@ -58,6 +58,14 @@ If this value is set to `true`, a warning is issued when a `null` pointer is fre
 a termination of the program, regardless of [`__lsan_invalidCrash`](#extern-bool-__lsan_invalidcrash).  
 Defaults to `false`.
 
+### `extern bool __lsan_zeroAllocation`
+If this value is set to `true`, a warning is issued when zero bytes are allocated. It does not cause a termination of
+the program, regardless of [`__lsan_invalidCrash`](#extern-bool-__lsan_invalidcrash).  
+Defaults to `false`.
+
+> [!NOTE]
+> Added in version **1.8**.
+
 ### `extern bool __lsan_trackMemory`
 > [!WARNING]
 > **_Deprecated_** since version 1.5: replaced by [`__lsan_statsActive`](#extern-bool-__lsan_statsactive).  

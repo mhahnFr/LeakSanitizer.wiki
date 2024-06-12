@@ -78,6 +78,10 @@ Abbreviation for [`__lsan_printFragmentationStats()`][3].
 > Added in version **1.2**.
 
 ### `void __lsan_printFragStats()`
+> [!WARNING]
+> **_Deprecated:_** since version 1.9, replaced by [`__lsan_printFStats()`][8] and [`__lsan_printFragmentationStats()`][3].  
+> _Will be removed in version 2._
+
 Abbreviation for [`__lsan_printFragmentationStats()`][3].
 
 > [!NOTE]
@@ -114,6 +118,11 @@ Abbreviation for [`__lsan_printFragmentationStatsWithWidth(size_t)`][4].
 > Added in version **1.2**.
 
 ### `void __lsan_printFragStatsWithWidth(size_t)`
+> [!WARNING]
+> **_Deprecated:_** since version 1.9, replaced by [`__lsan_printFStatsWithWidth(size_t)`][9] and 
+> [`__lsan_printFragmentationStatsWithWidth(size_t)`][4].  
+> _Will be removed in version 2._
+
 Abbreviation for [`__lsan_printFragmentationStatsWithWidth(size_t)`][4].
 
 > [!NOTE]
@@ -190,3 +199,5 @@ and guarantees to _not_ crash the program, even in the case the memory statistic
 [5]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout
 [6]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint
 [7]: #void-__lsan_printstatswithwidthsize_t
+[8]: #void-__lsan_printfstats
+[9]: #void-__lsan_printfstatswithwidthsize_t
