@@ -60,22 +60,6 @@ Read the documentation of the full set of functions [here][2].
 
 More about signal handlers [here][3].
 
-### Invalid `free`s
-The LeakSanitizer can also help to find invalid de-allocations.
-
-To do so enable `LSAN_INVALID_FREE` and `LSAN_STATS_ACTIVE` and deactivate
-`LSAN_INVALID_CRASH` (their documentation can be found [here][4]).
-
-**Example**:
-```shell
-LSAN_INVALID_FREE=true LSAN_STATS_ACTIVE=true LSAN_INVALID_CRASH=false ./a.out
-```
-
-> [!WARNING]
-> This might lead to falsely detected invalid de-allocations.
-> 
-> If you chase an invalid de-allocation this might still be helpful, though.
-
 [1]: #Behaviour
 [2]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_stats.h
 [3]: https://github.com/mhahnFr/LeakSanitizer/wiki/Signal-handlers
