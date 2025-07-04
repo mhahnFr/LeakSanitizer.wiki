@@ -192,12 +192,12 @@ and guarantees to _not_ crash the program, even in the case the memory statistic
 > [==============================...................................] of 661 objects peek
 > ```
 
-[1]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_statsactive
+[1]: lsan_internals.h#extern-bool-__lsan_statsactive
 [2]: #bool-__lsan_fragmentationstatsavailable
 [3]: #void-__lsan_printfragmentationstats
 [4]: #void-__lsan_printfragmentationstatswithwidthsize_t
-[5]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_printcout
-[6]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_internals.h#extern-bool-__lsan_humanprint
+[5]: lsan_internals.h#extern-bool-__lsan_printcout
+[6]: lsan_internals.h#extern-bool-__lsan_humanprint
 [7]: #void-__lsan_printstatswithwidthsize_t
 [8]: #void-__lsan_printfstats
 [9]: #void-__lsan_printfstatswithwidthsize_t
