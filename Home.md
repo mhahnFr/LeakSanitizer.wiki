@@ -2,65 +2,60 @@ Here you can find all information about the LeakSanitizer as well as the documen
 
 ## The features
 Apart from finding memory leaks this sanitizer has a few more sophisticated features:
+- Crashes are caught.
 - The behaviour can be adjusted.
 - Optional statistical bookkeeping can be queried with a **C** API.
-- A few additional signal handlers.
 
 ### Behaviour
-The behaviour of this sanitizer can be adjusted using a few variables. They can be set using the **C** API
-or as environment variables.
-
-All available variables can be found [here][4].
+The behaviour of this sanitizer can be adjusted using [environment variables][1].
 
 > [!TIP]
-> - **Example**:
+> **Example**:
 > ```shell
-> LSAN_LEAK_COUNT=100 ./a.out
-> ```
-> - **Example** using the **C** API:
-> ```C
-> #include <lsan_internals.h>
-> 
-> int main(void) {
->     __lsan_leakCount = 100;
-> }
+> LSAN_INDIRECT_LEAKS=true ./a.out
 > ```
 
 ### Statistics
-The statistical bookkeeping can be activated and queried using the **C** API.
+The statistics can be printed automatically by setting the environment variable [`LSAN_AUTO_STATS`][4] to a valid
+time interval.
 
-Activate the statistics using `LSAN_STATS_ACTIVE` or `__lsan_statsActive` as described [above][1].
+Alternatively, the **C** API can be used. Activate the statistical bookkeeping by setting the environment variable
+[`LSAN_STATS_ACTIVE`][5] to `true`.
 
 Read the documentation of the full set of functions [here][2].
 
 > [!TIP]
 > **Example** of printing the statistics:
 > ```C
-> #include <string.h>         // For strdup(...)
-> #include <lsan_internals.h> // For __lsan_statsActive
+> #include <string.h> // For strdup(...)
 > 
 > #include <lsan_stats.h>
 > 
 > int main(void) {
->     __lsan_statsActive = true;
-> 
->     void * pointer = strdup("Example leak");
+>     void* pointer = strdup("Example leak");
 > 
 >     __lsan_printStats();
 >     __lsan_printFragmentationStats();
 > }
 > ```
+> Execute it as follows: 
+> ```shell
+> LSAN_STATS_ACTIVE=true ./a.out
+> ```
 
 ### Signal handlers
-| Signal        | Action                                               |
-|---------------|------------------------------------------------------|
-| `SIGUSR1`     | Printing the current memory statistics.              |
-| `SIGUSR2`     | Printing a stacktrace where the signal was received. |
-| Deadly signal | Caught and a stacktrace of the crash is printed.     |
+The following signal handlers are available:
+
+| Signal            | Action                                                            |
+|-------------------|-------------------------------------------------------------------|
+| `SIGUSR1`         | Prints the current memory statistics if they have been activated. |
+| `SIGUSR2`         | Prints a stacktrace where the signal was received.                |
+| Any deadly signal | is caught and a stacktrace of the crash is printed.               |
 
 More about signal handlers [here][3].
 
-[1]: #Behaviour
-[2]: https://github.com/mhahnFr/LeakSanitizer/wiki/lsan_stats.h
-[3]: https://github.com/mhahnFr/LeakSanitizer/wiki/Signal-handlers
-[4]: https://github.com/mhahnFr/LeakSanitizer/wiki/Behaviour
+[1]: Behaviour
+[2]: lsan_stats.h
+[3]: Signal-handlers
+[4]: Behaviour#lsan_auto_stats
+[5]: Behaviour#lsan_stats_active
