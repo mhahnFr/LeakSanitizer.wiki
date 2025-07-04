@@ -144,7 +144,7 @@ Boolean variables can be assigned a number, they are interpreted as in the progr
 They can also be assigned (case-insensitive): `true` and `false`.
 
 #### File list
-File lists are file paths separated by `:`.
+File lists consist of file paths separated by `:`.
 
 #### Time interval
 Time intervals are defined as non-negative integral number, which may immediately be followed by the time unit, of which are supported:
