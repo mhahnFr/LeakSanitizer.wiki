@@ -1,22 +1,15 @@
-The LeakSanitizer adds a few signal handlers to your program.
-
-Signal handlers installed by your program take precedence over the LeakSanitizer's handlers.
+The LeakSanitizer catches deadly signals.
 
 ### Deadly signals
 Upon receipt of a deadly signal, the program is terminated and the callstack of the receiving point is printed.
 The faulty address is also printed if available.
 
 > [!TIP]
-> **Example**:
-> ```
-> Segmentation fault (SIGSEGV) on address 0x0!
-> Address not existent (MAPERR).
-> In: (fdf) get_next_line (bonus/get_next_line_bonus.c:0:37)
-> at: (fdf) generate_read_file (model/generate.c:79:9)
-> at: (fdf) generate_parse_arguments (model/generate.c:21:17)
-> at: (fdf) main (main.c:24:10)
-> at: (/usr/lib/dyld) start + 1903
-> ```
+> <picture>
+>     <source srcset="images/light/segfault.png" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+>     <source srcset="images/dark/segfault.png"  media="(prefers-color-scheme: dark)" />
+>     <img src="images/dark/segfault.png" alt="Example stacktrace of a segmentation fault">
+> </picture>
 
 #### Caught deadly signals
 - `SIGSEGV`
@@ -36,9 +29,11 @@ The faulty address is also printed if available.
 - `SIGPROF`
 - `SIGTRAP`
 
-### SIGUSR1
-The ``SIGUSR1`` causes the current memory statistics to be printed. It shows you the amount of the currently
+### `SIGUSR1`
+`SIGUSR1` causes the current memory statistics to be printed. It shows you the amount of the currently
 allocated objects and the amount of the currently allocated bytes as well as their peek values.
+
+These statistics are only available if the statistical bookkeeping is activated by [`LSAN_AUTO_STATS`][1] or [`LSAN_STATS_ACTIVE`][2].
 
 > [!TIP]
 > **Example**:
@@ -53,9 +48,8 @@ allocated objects and the amount of the currently allocated bytes as well as the
 > [=============================================.......................................................] of 661 objects peek
 > ```
 
-### SIGUSR2
-The ``SIGUSR2`` causes the callstack of the signal handler to be printed. One can easily see what the application is currently doing
-using that callstack.
+### `SIGUSR2`
+`SIGUSR2` causes the stacktrace of the signal handler to be printed.
 
 > [!TIP]
 > **Example**:
@@ -82,3 +76,6 @@ using that callstack.
 > at: (fdf) main (main.c:32:10)
 > at: (/usr/lib/dyld) start + 1903
 > ```
+
+[1]: Behaviour#lsan_auto_stats
+[2]: Behaviour#lsan_stats_active
