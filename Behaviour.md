@@ -1,8 +1,4 @@
-The LeakSanitizer allows you to adjust its behaviour using a set of variables.
-
-Since version
-- **1.6** they can be set as environment variables
-- **1.11** the *C* API for the behavioral variables is deprecated *(find its documentation [here][1])*
+The LeakSanitizer allows you to adjust its behaviour using a set of environment variables.
 
 ### `LSAN_HUMAN_PRINT`
 Indicates whether to print in a human-readable format.
@@ -155,7 +151,6 @@ Time intervals are defined as non-negative integral number, which may immediatel
 - `m`: minutes
 - `h`: hours
 
-[1]: lsan_internals.h
 [2]: #boolean
 [3]: #lsan_auto_stats
 [4]: lsan_stats.h
