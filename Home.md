@@ -34,8 +34,8 @@ Read the documentation of the full set of functions [here][2].
 > int main(void) {
 >     void* pointer = strdup("Example leak");
 > 
->     __lsan_printStats();
->     __lsan_printFragmentationStats();
+>     lsan_printStats();
+>     lsan_printFragmentationStats();
 > }
 > ```
 > Execute it as follows: 
