@@ -1,4 +1,4 @@
-The LeakSanitizer allows you to adjust its behaviour using a set of environment variables.
+The LeakSanitizer allows you to adjust its behavior using a set of environment variables.
 
 ### `LSAN_HUMAN_PRINT`
 Indicates whether to print in a human-readable format.
