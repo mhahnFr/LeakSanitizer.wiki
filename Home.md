@@ -3,11 +3,11 @@ Here you can find all information about the LeakSanitizer as well as the documen
 ## The features
 Apart from finding memory leaks this sanitizer has a few more sophisticated features:
 - Crashes are caught.
-- The behaviour can be adjusted.
+- The behavior can be adjusted.
 - Optional statistical bookkeeping can be queried with a **C** API.
 
-### Behaviour
-The behaviour of this sanitizer can be adjusted using [environment variables][1].
+### Behavior
+The behavior of this sanitizer can be adjusted using [environment variables][1].
 
 > [!TIP]
 > **Example**:
@@ -52,7 +52,7 @@ The following signal handlers are available:
 | `SIGUSR2`         | Prints a stacktrace where the signal was received.                |
 | Any deadly signal | is caught and a stacktrace of the crash is printed.               |
 
-More about signal handlers [here][3].
+Your own signal handlers take precedence. More about signal handlers [here][3].
 
 [1]: Behaviour
 [2]: lsan_stats.h
