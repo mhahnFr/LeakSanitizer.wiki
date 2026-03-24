@@ -90,16 +90,11 @@ and guarantees to _not_ crash the program, even in the case the memory statistic
 
 > [!TIP]
 > **Example**:
-> ```
-> Stats of the memory usage so far:
-> 297 objects in the heap, peek 661, 485 deleted objects.
-> 
-> 7.72 MiB currently used, peek 7.72 MiB.
-> [====================================================================================================] of 7.72 MiB peek
-> 
-> 297 objects currently in the heap, peek 661 objects.
-> [=============================================.......................................................] of 661 objects peek
-> ```
+> <picture>
+>     <source srcset="images/light/SIGUSR1.png" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+>     <source srcset="images/dark/SIGUSR1.png" media="(prefers-color-scheme: dark)" />
+>     <img src="images/dark/SIGUSR1.png" alt="Example stacktrace">
+> </picture>
 
 ### `void lsan_printStatsWithWidth(size_t)`
 Prints the statistics of the allocations. The size of the bar is specified by the given argument. The output
